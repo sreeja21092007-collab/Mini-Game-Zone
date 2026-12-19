@@ -1,0 +1,6 @@
+{
+  "name": "Mini Game Hub",
+  "description": "Play. Challenge. Win. Classic Tic Tac Toe with Minimax AI and Canvas Snake Game with persistent scores, game history, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
